@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Resume Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>📄 Resume Analyzer</h1>
+
+        <p>
+            Upload your resume and let AI analyze your skills.
+        </p>
+
+        <input
+                type="file"
+                id="resumeFile"
+                accept=".pdf">
+
+        <button onclick="analyzeResume()">
+
+            Analyze Resume
+
+        </button>
+
+        <div id="loading" class="loading">
+
+            ⏳ AI is analyzing your resume...
+
+        </div>
+
+        <div id="result"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
